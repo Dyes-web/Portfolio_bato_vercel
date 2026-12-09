@@ -1,0 +1,427 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Jezrel Bato Portfolio</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">J</div>
+            <div>
+                <h2>JEZREL BATO</h2>
+                <span>EDUCATIONAL TOUR</span>
+            </div>
+        </div>
+
+        <div class="nav-label">MAIN MENU</div>
+
+        <nav class="navigation">
+            <a href="dashboard.html" class="nav-link">
+                <span>▦</span> Dashboard
+            </a>
+
+            <a href="index.html" class="nav-link">
+                <span>⌂</span> Home
+            </a>
+
+            <a href="about.html" class="nav-link">
+                <span>○</span> About Me
+            </a>
+
+            <a href="resume.html" class="nav-link">
+                <span>▤</span> My Resume
+            </a>
+
+            <div class="nav-label">MY JOURNEY</div>
+
+            <a href="destination.html" class="nav-link">
+                <span>⌖</span> Destination
+            </a>
+
+            <a href="journal.html" class="nav-link">
+                <span>▤</span> Journal
+            </a>
+
+            <a href="achievements.html" class="nav-link">
+                <span>✧</span> Achievements
+            </a>
+
+            <a href="gallery.html" class="nav-link active">
+                <span>▧</span> Gallery
+            </a>
+
+            <a href="reflection.html" class="nav-link">
+                <span>✎</span> Reflection
+            </a>
+
+            <div class="nav-label">OTHERS</div>
+
+            <a href="contact.html" class="nav-link">
+                <span>✉</span> Contact
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="footer-line"></div>
+            <p>MY EDUCATIONAL TOUR</p>
+            <span>Discover. Experience. Learn.</span>
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="breadcrumb">MY JOURNEY / GALLERY</p>
+                <h2>Photo Gallery</h2>
+            </div>
+
+            <div class="profile">
+                <div class="profile-avatar">J</div>
+                <div>
+                    <strong>Jezrel Bato</strong>
+                    <small>Portfolio Owner</small>
+                </div>
+            </div>
+        </header>
+
+        <section class="content">
+
+            <!-- GALLERY HERO -->
+            <section class="gallery-hero">
+
+                <span class="eyebrow">MY EDUCATIONAL TOUR MEMORIES</span>
+
+                <h1>
+                    Moments Worth<br>
+                    <span>Remembering.</span>
+                </h1>
+
+                <p>
+                    A collection of photographs capturing my experiences,
+                    discoveries, friendships, and unforgettable moments
+                    during my educational tour in Davao City.
+                </p>
+
+                <div class="gallery-hero-info">
+                    <span>EXPLORE</span>
+                    <span>CAPTURE</span>
+                    <span>REMEMBER</span>
+                </div>
+
+            </section>
+
+            <!-- GALLERY INTRO -->
+            <section class="gallery-intro">
+
+                <div>
+                    <span class="eyebrow">CAPTURED MEMORIES</span>
+                    <h2>My Journey in Pictures</h2>
+                </div>
+
+                <p>
+                    Every photograph represents a special moment
+                    from the educational tour. From company visits
+                    to group activities, these memories remind me
+                    of the things I experienced and learned.
+                </p>
+
+            </section>
+
+            <!-- PHOTO GRID -->
+            <section class="gallery-section">
+
+                <div class="gallery-heading">
+                    <div>
+                        <span class="eyebrow">PHOTO COLLECTION</span>
+                        <h2>Explore My Memories</h2>
+                    </div>
+
+                    <span class="gallery-count">
+                        14 PHOTOS
+                    </span>
+                </div>
+
+                <div class="gallery-grid">
+
+                    <!-- PHOTO 01 -->
+                    <div class="gallery-card">
+                        <button type="button" class="gallery-image-button"
+                            onclick="openLightbox('assets/images/tour1.jpg', 'Buffet Experience')">
+                            <img src="assets/images/tour1.jpg" alt="Buffet Experience" loading="lazy">
+                            <span class="gallery-overlay"><span>VIEW PHOTO ↗</span></span>
+                        </button>
+                        <div class="gallery-card-info">
+                            <span class="gallery-category">Technology Visit</span>
+                            <h3>Buffet Experience</h3>
+                            <span class="gallery-number">PHOTO 01</span>
+                        </div>
+                    </div>
+
+                    <!-- PHOTO 02 -->
+                    <div class="gallery-card">
+                        <button type="button" class="gallery-image-button"
+                            onclick="openLightbox('assets/images/tour2.jpg', 'Jairosoft JIT')">
+                            <img src="assets/images/tour2.jpg" alt="Jairosoft JIT" loading="lazy">
+                            <span class="gallery-overlay"><span>VIEW PHOTO ↗</span></span>
+                        </button>
+                        <div class="gallery-card-info">
+                            <span class="gallery-category">Company Visit</span>
+                            <h3>Jairosoft JIT</h3>
+                            <span class="gallery-number">PHOTO 02</span>
+                        </div>
+                    </div>
+
+                    <!-- PHOTO 03 -->
+                    <div class="gallery-card">
+                        <button type="button" class="gallery-image-button"
+                            onclick="openLightbox('assets/images/tour3.jpg', 'Group Memories')">
+                            <img src="assets/images/tour3.jpg" alt="Group Memories" loading="lazy">
+                            <span class="gallery-overlay"><span>VIEW PHOTO ↗</span></span>
+                        </button>
+                        <div class="gallery-card-info">
+                            <span class="gallery-category">Educational Tour</span>
+                            <h3>Group Memories</h3>
+                            <span class="gallery-number">PHOTO 03</span>
+                        </div>
+                    </div>
+
+                    <!-- PHOTO 04 -->
+                    <div class="gallery-card">
+                        <button type="button" class="gallery-image-button"
+                            onclick="openLightbox('assets/images/tour4.jpg', 'First Ride indabas')">
+                            <img src="assets/images/tour4.jpg" alt="First Ride indabas" loading="lazy">
+                            <span class="gallery-overlay"><span>VIEW PHOTO ↗</span></span>
+                        </button>
+                        <div class="gallery-card-info">
+                            <span class="gallery-category">Group Bonding</span>
+                            <h3>First Ride indabas</h3>
+                            <span class="gallery-number">PHOTO 04</span>
+                        </div>
+                    </div>
+
+                    <!-- PHOTO 05 -->
+                    <div class="gallery-card">
+                        <button type="button" class="gallery-image-button"
+                            onclick="openLightbox('assets/images/tour5.jpg', 'Tour Bus')">
+                            <img src="assets/images/tour5.jpg" alt="Tour Bus" loading="lazy">
+                            <span class="gallery-overlay"><span>VIEW PHOTO ↗</span></span>
+                        </button>
+                        <div class="gallery-card-info">
+                            <span class="gallery-category">Group Bonding</span>
+                            <h3>Tour Bus</h3>
+                            <span class="gallery-number">PHOTO 05</span>
+                        </div>
+                    </div>
+
+                    <!-- PHOTO 06 -->
+                    <div class="gallery-card">
+                        <button type="button" class="gallery-image-button"
+                            onclick="openLightbox('assets/images/tour6.jpg', 'with classmate')">
+                            <img src="assets/images/tour6.jpg" alt="with classmate" loading="lazy">
+                            <span class="gallery-overlay"><span>VIEW PHOTO ↗</span></span>
+                        </button>
+                        <div class="gallery-card-info">
+                            <span class="gallery-category">Company Visit</span>
+                            <h3>with classmate</h3>
+                            <span class="gallery-number">PHOTO 06</span>
+                        </div>
+                    </div>
+
+                    <!-- PHOTO 07 -->
+                    <div class="gallery-card">
+                        <button type="button" class="gallery-image-button"
+                            onclick="openLightbox('assets/images/tour7.jpg', 'Vitro Wabad')">
+                            <img src="assets/images/tour7.jpg" alt="Vitro Wabad" loading="lazy">
+                            <span class="gallery-overlay"><span>VIEW PHOTO ↗</span></span>
+                        </button>
+                        <div class="gallery-card-info">
+                            <span class="gallery-category">Company Visit</span>
+                            <h3>Vitro Wabad</h3>
+                            <span class="gallery-number">PHOTO 07</span>
+                        </div>
+                    </div>
+
+                    <!-- PHOTO 08 -->
+                    <div class="gallery-card">
+                        <button type="button" class="gallery-image-button"
+                            onclick="openLightbox('assets/images/tour8.jpg', 'Tour Memories')">
+                            <img src="assets/images/tour8.jpg" alt="Tour Memories" loading="lazy">
+                            <span class="gallery-overlay"><span>VIEW PHOTO ↗</span></span>
+                        </button>
+                        <div class="gallery-card-info">
+                            <span class="gallery-category">Group Experience</span>
+                            <h3>Tour Memories</h3>
+                            <span class="gallery-number">PHOTO 08</span>
+                        </div>
+                    </div>
+
+                    <!-- PHOTO 09 -->
+                    <div class="gallery-card">
+                        <button type="button" class="gallery-image-button"
+                            onclick="openLightbox('assets/images/tour9.jpg', 'JAIROSOFT')">
+                            <img src="assets/images/tour9.jpg" alt="JAIROSOFT" loading="lazy">
+                            <span class="gallery-overlay"><span>VIEW PHOTO ↗</span></span>
+                        </button>
+                        <div class="gallery-card-info">
+                            <span class="gallery-category">Technology Visit</span>
+                            <h3>JAIROSOFT</h3>
+                            <span class="gallery-number">PHOTO 09</span>
+                        </div>
+                    </div>
+
+                    <!-- PHOTO 10 -->
+                    <div class="gallery-card">
+                        <button type="button" class="gallery-image-button"
+                            onclick="openLightbox('assets/images/tour10.jpg', 'Educational Tour')">
+                            <img src="assets/images/tour10.jpg" alt="Educational Tour" loading="lazy">
+                            <span class="gallery-overlay"><span>VIEW PHOTO ↗</span></span>
+                        </button>
+                        <div class="gallery-card-info">
+                            <span class="gallery-category">Group Memories</span>
+                            <h3>Educational Tour</h3>
+                            <span class="gallery-number">PHOTO 10</span>
+                        </div>
+                    </div>
+
+                    <!-- PHOTO 11 -->
+                    <div class="gallery-card">
+                        <button type="button" class="gallery-image-button"
+                            onclick="openLightbox('assets/images/tour11.jpg', 'Jairosoft JIT')">
+                            <img src="assets/images/tour11.jpg" alt="Jairosoft JIT" loading="lazy">
+                            <span class="gallery-overlay"><span>VIEW PHOTO ↗</span></span>
+                        </button>
+                        <div class="gallery-card-info">
+                            <span class="gallery-category">Company Visit</span>
+                            <h3>Jairosoft JIT</h3>
+                            <span class="gallery-number">PHOTO 11</span>
+                        </div>
+                    </div>
+
+                    <!-- PHOTO 12 -->
+                    <div class="gallery-card">
+                        <button type="button" class="gallery-image-button"
+                            onclick="openLightbox('assets/images/tour13.jpg', 'Tour Portrait')">
+                            <img src="assets/images/tour13.jpg" alt="Tour Portrait" loading="lazy">
+                            <span class="gallery-overlay"><span>VIEW PHOTO ↗</span></span>
+                        </button>
+                        <div class="gallery-card-info">
+                            <span class="gallery-category">Personal Memory</span>
+                            <h3>Tour Portrait</h3>
+                            <span class="gallery-number">PHOTO 12</span>
+                        </div>
+                    </div>
+
+                    <!-- PHOTO 13 -->
+                    <div class="gallery-card">
+                        <button type="button" class="gallery-image-button"
+                            onclick="openLightbox('assets/images/tour14.jpg', 'JAIROSOFT')">
+                            <img src="assets/images/tour14.jpg" alt="JAIROSOFT" loading="lazy">
+                            <span class="gallery-overlay"><span>VIEW PHOTO ↗</span></span>
+                        </button>
+                        <div class="gallery-card-info">
+                            <span class="gallery-category">Technonolgy Visit</span>
+                            <h3>JAIROSOFT</h3>
+                            <span class="gallery-number">PHOTO 13</span>
+                        </div>
+                    </div>
+
+                    <!-- PHOTO 14 -->
+                    <div class="gallery-card">
+                        <button type="button" class="gallery-image-button"
+                            onclick="openLightbox('assets/images/tour15.jpg', 'Vitro Davao')">
+                            <img src="assets/images/tour15.jpg" alt="Vitro Davao" loading="lazy">
+                            <span class="gallery-overlay"><span>VIEW PHOTO ↗</span></span>
+                        </button>
+                        <div class="gallery-card-info">
+                            <span class="gallery-category">Technology Visit</span>
+                            <h3>Vitro Davao</h3>
+                            <span class="gallery-number">PHOTO 14</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- CLOSING -->
+            <section class="gallery-closing">
+
+                <span class="eyebrow">MEMORIES THAT LAST</span>
+
+                <h2>Every Picture Tells a Story.</h2>
+
+                <p>
+                    These photographs are more than just memories.
+                    They represent the experiences, lessons, and
+                    friendships that made my educational tour meaningful.
+                </p>
+
+                <a href="reflection.html" class="primary-btn">
+                    Read My Reflection →
+                </a>
+
+            </section>
+
+            <footer class="page-footer">
+                © 2026 Jezrel Bato | Educational Tour Portfolio
+            </footer>
+
+        </section>
+
+    </main>
+
+</div>
+
+<!-- LIGHTBOX -->
+<div class="gallery-lightbox" id="galleryLightbox">
+
+    <button class="lightbox-close" onclick="closeLightbox()">
+        &times;
+    </button>
+
+    <div class="lightbox-content">
+        <img id="lightboxImage" src="" alt="Selected tour photograph">
+        <h3 id="lightboxTitle"></h3>
+    </div>
+
+</div>
+
+<script>
+function openLightbox(image, title) {
+    document.getElementById("galleryLightbox").classList.add("show");
+    document.getElementById("lightboxImage").src = image;
+    document.getElementById("lightboxTitle").textContent = title;
+}
+
+function closeLightbox() {
+    document.getElementById("galleryLightbox").classList.remove("show");
+}
+
+document.getElementById("galleryLightbox").addEventListener("click", function(e) {
+    if (e.target === this) {
+        closeLightbox();
+    }
+});
+
+document.addEventListener("keydown", function(e) {
+    if (e.key === "Escape") {
+        closeLightbox();
+    }
+});
+</script>
+
+</body>
+</html>
