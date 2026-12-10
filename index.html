@@ -52,6 +52,20 @@
     <!-- MAIN CONTENT -->
     <main class="main-content">
 
+        <!-- MOBILE HAMBURGER BUTTON -->
+        <button
+            type="button"
+            class="mobile-menu-btn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            onclick="
+                const sidebar = document.querySelector('.sidebar');
+                const isOpen = sidebar.classList.toggle('mobile-open');
+                this.setAttribute('aria-expanded', isOpen);
+            ">
+            ☰
+        </button>
+
         <header class="topbar">
             <div>
                 <p class="breadcrumb">MAIN MENU / HOME</p>

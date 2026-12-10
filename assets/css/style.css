@@ -2910,3 +2910,186 @@ p, span, strong, small, li,
 label, div {
     caret-color: transparent;
 }
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+    --navy: #14243a;
+    --deep-navy: #0d192b;
+    --slate: #53657a;
+    --gold: #c6a15b;
+    --background: #f4f6f9;
+    --white: #ffffff;
+    --border: #e5e9ef;
+    --text: #253449;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+.app-container {
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 255px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: var(--deep-navy);
+    color: white;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 8px 35px;
+}
+
+.brand-icon {
+    width: 42px;
+    height: 42px;
+    background: var(--gold);
+    color: var(--deep-navy);
+    display: grid;
+    place-items: center;
+    font-size: 23px;
+    font-weight: 800;
+    border-radius: 8px;
+}
+
+.brand h2 {
+    font-size: 15px;
+    letter-spacing: 1.5px;
+}
+
+.brand span {
+    color: #aab5c4;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+.nav-label {
+    font-size: 10px;
+    color: #8795a9;
+    letter-spacing: 1.5px;
+    margin: 20px 10px 12px;
+}
+
+.navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 13px;
+    color: #bdc8d7;
+    text-decoration: none;
+    font-size: 13px;
+    border-radius: 6px;
+    transition: .2s;
+}
+
+/* ==================================
+   MOBILE HAMBURGER MENU
+================================== */
+
+.mobile-menu-btn {
+    display: none;
+}
+
+@media (max-width: 650px) {
+
+    .mobile-menu-btn {
+        display: flex;
+        position: fixed;
+        top: 18px;
+        left: 15px;
+        z-index: 1200;
+        width: 42px;
+        height: 42px;
+        align-items: center;
+        justify-content: center;
+        background: #c6a15b;
+        color: #0d192b;
+        border: none;
+        border-radius: 6px;
+        font-size: 25px;
+        cursor: pointer;
+    }
+
+    .sidebar {
+        width: 255px !important;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1100;
+        padding: 30px 20px !important;
+        transform: translateX(-100%);
+        transition: transform .3s ease;
+        overflow-y: auto;
+    }
+
+    .sidebar.mobile-open {
+        transform: translateX(0);
+    }
+
+    .sidebar .brand {
+        justify-content: flex-start;
+        padding: 0 8px 35px;
+    }
+
+    .sidebar .brand > div:last-child {
+        display: block;
+    }
+
+    .sidebar .nav-label,
+    .sidebar .nav-link {
+        display: flex;
+    }
+
+    .sidebar .nav-label {
+        margin: 20px 10px 12px;
+    }
+
+    .sidebar .nav-link {
+        justify-content: flex-start;
+        padding: 12px 13px;
+    }
+
+    .sidebar .nav-link span {
+        width: 20px;
+    }
+
+    .sidebar .sidebar-footer {
+        display: block;
+    }
+
+    .main-content {
+        margin-left: 0 !important;
+        width: 100%;
+    }
+
+    .topbar {
+        padding-left: 65px !important;
+    }
+}
