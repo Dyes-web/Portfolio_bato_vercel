@@ -11,6 +11,7 @@
 
 <div class="app-container">
 
+    <!-- SIDEBAR -->
     <aside class="sidebar">
         <div class="brand">
             <div class="brand-icon">J</div>
@@ -21,6 +22,7 @@
         </div>
 
         <div class="nav-label">MAIN MENU</div>
+
         <nav class="navigation">
             <a href="dashboard.html" class="nav-link"><span>▦</span> Dashboard</a>
             <a href="index.html" class="nav-link"><span>⌂</span> Home</a>
@@ -28,6 +30,7 @@
             <a href="resume.html" class="nav-link"><span>▤</span> My Resume</a>
 
             <div class="nav-label">MY JOURNEY</div>
+
             <a href="destination.html" class="nav-link"><span>⌖</span> Destination</a>
             <a href="journal.html" class="nav-link"><span>▤</span> Journal</a>
             <a href="achievements.html" class="nav-link"><span>✧</span> Achievements</a>
@@ -35,6 +38,7 @@
             <a href="reflection.html" class="nav-link"><span>✎</span> Reflection</a>
 
             <div class="nav-label">OTHERS</div>
+
             <a href="contact.html" class="nav-link active"><span>✉</span> Contact</a>
         </nav>
 
@@ -45,7 +49,22 @@
         </div>
     </aside>
 
+    <!-- MAIN CONTENT -->
     <main class="main-content">
+
+        <!-- MOBILE HAMBURGER MENU -->
+        <button
+            type="button"
+            class="mobile-menu-btn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            onclick="
+                const sidebar = document.querySelector('.sidebar');
+                const isOpen = sidebar.classList.toggle('mobile-open');
+                this.setAttribute('aria-expanded', isOpen);
+            ">
+            ☰
+        </button>
 
         <header class="topbar">
             <div>
