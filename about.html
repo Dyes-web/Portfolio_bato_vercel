@@ -9,42 +9,133 @@
 </head>
 <body>
 
-<div class="about-container">
+<div class="app-container">
 
-    <div class="about-image">
-        <img src="assets/images/profile.webp" alt="Jezrel Bato">
-    </div>
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
 
-    <div class="about-content">
-        <span class="section-label">GET TO KNOW ME</span>
-
-        <h1>About Me</h1>
-
-        <h2>Hello, I'm <span>Jezrel Bato.</span></h2>
-
-        <p>
-            I am a student who enjoys learning, exploring new places,
-            and experiencing new opportunities. Through my educational
-            tour in Davao City, I gained valuable knowledge and memories
-            that helped me appreciate learning beyond the classroom.
-        </p>
-
-        <p>
-            This portfolio showcases my educational journey, the places
-            I visited, the activities I experienced, and the lessons
-            I gained throughout the tour.
-        </p>
-
-        <div class="about-details">
-            <p><strong>Name:</strong> Jezrel Bato</p>
-            <p><strong>Tour Location:</strong> Davao City</p>
-            <p><strong>Interest:</strong> Technology and Learning</p>
+        <div class="brand">
+            <div class="brand-icon">P</div>
+            <div>
+                <h2>PORTFOLIO</h2>
+                <span>EDUCATIONAL TOUR</span>
+            </div>
         </div>
 
-        <a href="destination.html" class="about-button">
-            Explore My Journey →
-        </a>
-    </div>
+        <div class="nav-label">MAIN MENU</div>
+
+        <nav class="navigation">
+            <a href="dashboard.html" class="nav-link">
+                <span>▦</span> Dashboard
+            </a>
+
+            <a href="index.html" class="nav-link">
+                <span>⌂</span> Home
+            </a>
+
+            <a href="about.html" class="nav-link active">
+                <span>○</span> About Me
+            </a>
+
+            <a href="resume.html" class="nav-link">
+                <span>▤</span> My Resume
+            </a>
+
+            <div class="nav-label">MY JOURNEY</div>
+
+            <a href="destination.html" class="nav-link">
+                <span>⌖</span> Destination
+            </a>
+
+            <a href="journal.html" class="nav-link">
+                <span>▤</span> Journal
+            </a>
+
+            <a href="achievements.html" class="nav-link">
+                <span>✧</span> Achievements
+            </a>
+
+            <a href="gallery.html" class="nav-link">
+                <span>▧</span> Gallery
+            </a>
+
+            <a href="reflection.html" class="nav-link">
+                <span>✎</span> Reflection
+            </a>
+
+            <div class="nav-label">OTHERS</div>
+
+            <a href="contact.html" class="nav-link">
+                <span>✉</span> Contact
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="footer-line"></div>
+            <p>MY EDUCATIONAL TOUR</p>
+            <span>Discover. Experience. Learn.</span>
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- MOBILE HAMBURGER MENU -->
+        <button
+            type="button"
+            class="mobile-menu-btn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            onclick="
+                const sidebar = document.querySelector('.sidebar');
+                const isOpen = sidebar.classList.toggle('mobile-open');
+                this.setAttribute('aria-expanded', isOpen);
+            ">
+            ☰
+        </button>
+
+        <!-- ABOUT CONTENT -->
+        <div class="about-container">
+
+            <div class="about-image">
+                <img src="assets/images/profile.webp" alt="Jezrel Bato">
+            </div>
+
+            <div class="about-content">
+                <span class="section-label">GET TO KNOW ME</span>
+
+                <h1>About Me</h1>
+
+                <h2>Hello, I'm <span>Jezrel Bato.</span></h2>
+
+                <p>
+                    I am a student who enjoys learning, exploring new places,
+                    and experiencing new opportunities. Through my educational
+                    tour in Davao City, I gained valuable knowledge and memories
+                    that helped me appreciate learning beyond the classroom.
+                </p>
+
+                <p>
+                    This portfolio showcases my educational journey, the places
+                    I visited, the activities I experienced, and the lessons
+                    I gained throughout the tour.
+                </p>
+
+                <div class="about-details">
+                    <p><strong>Name:</strong> Jezrel Bato</p>
+                    <p><strong>Tour Location:</strong> Davao City</p>
+                    <p><strong>Interest:</strong> Technology and Learning</p>
+                </div>
+
+                <a href="destination.html" class="about-button">
+                    Explore My Journey →
+                </a>
+            </div>
+
+        </div>
+
+    </main>
 
 </div>
 
