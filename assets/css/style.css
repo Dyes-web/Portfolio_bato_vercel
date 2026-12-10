@@ -3093,3 +3093,76 @@ body {
         padding-left: 65px !important;
     }
 }
+
+/* =====================================
+   ACHIEVEMENTS CERTIFICATE - TEXT FIX
+===================================== */
+
+.certificate-display {
+    background: #102F49 !important;
+    border: 1px solid rgba(217, 164, 65, 0.35);
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.certificate-details {
+    background: #102F49 !important;
+    padding: 25px !important;
+}
+
+.certificate-details h3 {
+    color: #FFFFFF !important;
+    font-size: 25px;
+    line-height: 1.4;
+}
+
+.certificate-details p {
+    color: #D5DFE8 !important;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.certificate-details p strong {
+    color: #FFFFFF !important;
+}
+
+.certificate-details .achievement-label {
+    color: #E9BB7C !important;
+}
+
+.certificate-meta span {
+    color: #D9A441 !important;
+}
+
+.certificate-meta strong {
+    color: #FFFFFF !important;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.certificate-image-caption {
+    color: #D5DFE8 !important;
+}
+
+@media (max-width: 850px) {
+    .certificate-display {
+        grid-template-columns: 1fr !important;
+        gap: 15px;
+        padding: 18px;
+    }
+
+    .certificate-details {
+        padding: 15px 5px !important;
+    }
+
+    .certificate-details h3 {
+        font-size: 23px;
+    }
+
+    .certificate-button {
+        display: inline-block;
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+    }
+}
